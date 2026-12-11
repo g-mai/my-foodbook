@@ -10,7 +10,7 @@ tags:
   - chicken
   - main-course
   - stovetop
-image: ./images/smashed-chicken-gyro.jpg
+image: ./images/smashed-chicken-gyro.jpeg
 imageAlt: Chicken gyro pita with tomato, red onion, greens and tzatziki
 ingredients:
   - name: pita bread wrap
