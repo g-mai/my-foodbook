@@ -5,8 +5,6 @@ addedAt: '2026-12-11T00:00:00Z'
 language: en
 measurementSystem: metric
 servings: 4
-prepMinutes: 10
-cookMinutes: 30
 categories:
   - chicken
   - main-course
@@ -53,15 +51,15 @@ ingredients:
   - name: salt and black pepper
     quantity: to taste
 ---
- 
+
 ## Instructions
 
-1. Finely chop the onion and garlic. Drain and chop the sun-dried tomatoes if needed. Season the chicken breasts with salt and black pepper.
+1. Finely chop the onion, garlic and sun-dried tomatoes. Pat the chicken breasts dry and season with salt and black pepper.
 2. Heat the olive oil in a large skillet over medium-high heat. Brown the chicken breasts on both sides, then transfer them to a plate. They will finish cooking in the sauce.
-3. Add the onion and garlic to the same skillet and cook until softened. Stir in the sun-dried tomatoes.
-4. Pour in the cream and bring to a gentle simmer. Return the chicken to the skillet and simmer for about 20 minutes, or until the chicken is cooked through.
-5. Stir in the spinach and let it wilt. Add the grated Parmesan, the juice of the lemons and the capers. Taste and adjust the seasoning.
-6. Finish with fresh basil and serve hot.
+3. Add more oil if needed, then soften the onion and garlic in the same skillet. Stir in the sun-dried tomatoes and cream.
+4. Return the chicken to the sauce. Cover and simmer gently for 20 minutes, until cooked through.
+5. Add the spinach for the last 2–3 minutes and stir until wilted. Adjust the salt and pepper.
+6. Stir in the Parmesan and grate the zest of one lemon over the dish. Cut the other lemon into wedges or slices to serve alongside. Top with capers, extra Parmesan and basil.
 
 ## Notes
 
